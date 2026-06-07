@@ -46,7 +46,7 @@ export default function Home() {
             </button>
           </Link>
           <a
-            href="https://github.com/harshit2004h/Resume-Screening-System"
+            href="https://github.com/Epsaron/AI-Resume-Screening-System"
             target="_blank"
             rel="noopener noreferrer"
           >

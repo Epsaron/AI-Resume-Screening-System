@@ -110,7 +110,7 @@ export default function ContactPage() {
               <div className="bg-gray-100 dark:bg-gray-800 shadow-sm rounded-lg p-4">
                 <h3 className="font-semibold">Give us a call.</h3>
                 <p className="text-lg font-bold text-blue-600 dark:text-blue-400">
-                  +91-69696-96969
+                  +91-9486308035
                 </p>
                 <p className="text-sm text-gray-600 dark:text-gray-400">
                   Not in the India?{" "}

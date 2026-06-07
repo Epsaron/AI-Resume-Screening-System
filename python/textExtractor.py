@@ -1,7 +1,7 @@
 from pypdf import PdfReader
 import requests
 from io import BytesIO
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 import google.generativeai as genai
 from dotenv import load_dotenv
 import os

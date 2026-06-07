@@ -124,3 +124,7 @@ Licensed under the **MIT License** – Feel free to use, modify, and share.
 
 Got ideas or improvements?  
 👉 Submit a PR or open an issue—we’d love your input!
+
+
+## backend run command: cd python,uvicorn mainFastApi:app --reload
+## frondent run command: npm run dev
